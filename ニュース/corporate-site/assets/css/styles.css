@@ -1,0 +1,62 @@
+/* Base */
+:root {
+  --brand-primary: #0d6efd;
+  --brand-dark: #0b2239;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  /* Yellow background for improved brightness */
+  background: #fff3cd; /* Bootstrap warning-like pale yellow */
+  color: #212529; /* high-contrast body text */
+}
+
+/* Readability on gradient */
+.text-shadow {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* Sections */
+section {
+  scroll-margin-top: 80px; /* offset for sticky navbar */
+}
+
+.section-title {
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+/* Glass card look for contrast on gradient */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: saturate(140%) blur(6px);
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+/* Navbar tweaks */
+.navbar .nav-link {
+  font-weight: 600;
+}
+.navbar .nav-link.active, .navbar .nav-link:hover {
+  color: #fff;
+}
+
+/* Footer */
+footer a:hover {
+  color: var(--brand-primary) !important;
+}
+
+/* Utilities */
+.bg-cover {
+  background-size: cover;
+  background-position: center;
+}

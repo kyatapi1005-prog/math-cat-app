@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>AI | TechCrunch</title>
+	<atom:link href="https://techcrunch.com/tag/ai/feed/" rel="self" type="application/rss+xml" />
+	<link>https://techcrunch.com/tag/ai/</link>
+	<description>Startup and Technology News</description>
+	<lastBuildDate>Mon, 17 Nov 2025 19:20:53 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.8.3</generator>
+
+<image>
+	<url>https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32</url>
+	<title>AI | TechCrunch</title>
+	<link>https://techcrunch.com/tag/ai/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Google rolls out its AI &#8216;Flight Deals&#8217; tool globally, adds new travel features in Search</title>
+		<link>https://techcrunch.com/2025/11/17/google-rolls-out-its-ai-flight-deals-tool-globally-adds-new-travel-features-in-search/</link>
+		
+		<dc:creator><![CDATA[Aisha Malik]]></dc:creator>
+		<pubDate>Mon, 17 Nov 2025 17:00:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[google flights]]></category>
+		<category><![CDATA[Google Search]]></category>
+		<category><![CDATA[travel]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3068331</guid>
+
+					<description><![CDATA[To get started, users need to describe where, when, and how they want to travel. Flight Deals will then use AI to display the best bargains available. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Are data centers the new oil fields?</title>
+		<link>https://techcrunch.com/podcast/are-data-centers-the-new-oil-fields/</link>
+		
+		<dc:creator><![CDATA[Maggie Nye, Anthony Ha]]></dc:creator>
+		<pubDate>Fri, 14 Nov 2025 18:18:46 +0000</pubDate>
+				<category><![CDATA[Venture]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Spyware]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[Pluribus]]></category>
+		<category><![CDATA[Equity podcast]]></category>
+		<category><![CDATA[einride]]></category>
+		<category><![CDATA[wonderful]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?post_type=tc_podcast&#038;p=3068024</guid>
+
+					<description><![CDATA[A new report from the International Energy Agency (IEA) shows that $580 billion will be spent globally on AI data centers in 2025 alone. This is $40 billion more than will be spent on new oil supplies — leading us to conclude that data centers are the new oil fields. But is this a net [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Apple&#8217;s new App Review Guidelines clamp down on apps sharing personal data with &#8216;third-party AI&#8217;</title>
+		<link>https://techcrunch.com/2025/11/13/apples-new-app-review-guidelines-clamp-down-on-apps-sharing-personal-data-with-third-party-ai/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Thu, 13 Nov 2025 21:14:35 +0000</pubDate>
+				<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Apple]]></category>
+		<category><![CDATA[ai apps]]></category>
+		<category><![CDATA[data privacy]]></category>
+		<category><![CDATA[privacy]]></category>
+		<category><![CDATA[developers]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3067790</guid>
+
+					<description><![CDATA[Apple updates its App Store rules to restrict apps from sharing personal data with third-party AI without disclosure and explicit permission. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Court rules that OpenAI violated German copyright law; orders it to pay damages</title>
+		<link>https://techcrunch.com/2025/11/12/court-rules-that-openai-violated-german-copyright-law-ordered-it-to-pay-damages/</link>
+		
+		<dc:creator><![CDATA[Dominic-Madori Davis]]></dc:creator>
+		<pubDate>Wed, 12 Nov 2025 19:18:59 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[copyright]]></category>
+		<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[sam altman]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3067102</guid>
+
+					<description><![CDATA[A German court ruled that OpenAI’s ChatGPT violated the nation’s copyright laws by training its language models on licensed musical work without permission.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>VC Jennifer Neundorfer explains how founders can stand out in a crowded AI market</title>
+		<link>https://techcrunch.com/2025/11/10/vc-jennifer-neundorfer-explains-how-founders-can-stand-out-in-a-crowded-ai-market/</link>
+		
+		<dc:creator><![CDATA[Dominic-Madori Davis]]></dc:creator>
+		<pubDate>Mon, 10 Nov 2025 23:30:00 +0000</pubDate>
+				<category><![CDATA[Venture]]></category>
+		<category><![CDATA[Startups]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[venture]]></category>
+		<category><![CDATA[january ventures]]></category>
+		<category><![CDATA[jennifer neundorfer]]></category>
+		<category><![CDATA[Disrupt 2025]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3066484</guid>
+
+					<description><![CDATA[January Ventures co-founder Jennifer Neundorfer discussed this AI-driven funding market on the Equity podcast during TechCrunch Disrupt.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Roelof Botha on Sequoia, startup building, and Washington — days before stepping down</title>
+		<link>https://techcrunch.com/podcast/roelof-botha-on-sequoia-startup-building-and-washington-days-before-stepping-down/</link>
+		
+		<dc:creator><![CDATA[Maggie Nye]]></dc:creator>
+		<pubDate>Tue, 04 Nov 2025 21:29:17 +0000</pubDate>
+				<category><![CDATA[Venture]]></category>
+		<category><![CDATA[Sequoia]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[StrictlyVC Download]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?post_type=tc_podcast&#038;p=3067826</guid>
+
+					<description><![CDATA[In this episode recorded live at TechCrunch Disrupt 2025, TechCrunch’s editor-in-chief Connie Loizos talks with Roelof Botha about Sequoia’s approach to finding and backing outlier companies — just days before he announced he was stepping down from the firm. Loizos and Botha discuss why he thinks venture capital isn’t really an asset class, how Sequoia’s [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Meta has an AI product problem </title>
+		<link>https://techcrunch.com/2025/11/02/meta-has-an-ai-product-problem/</link>
+		
+		<dc:creator><![CDATA[Russell Brandom]]></dc:creator>
+		<pubDate>Sun, 02 Nov 2025 16:00:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Mark Zuckerberg]]></category>
+		<category><![CDATA[Meta]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3064376</guid>
+
+					<description><![CDATA[Meta's AI spending is starting to make Wall Street nervous.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Zoom CEO Eric Yuan says AI will shorten our workweek</title>
+		<link>https://techcrunch.com/2025/10/27/zoom-ceo-eric-yuan-says-ai-will-shorten-our-workweek/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Tue, 28 Oct 2025 00:14:39 +0000</pubDate>
+				<category><![CDATA[Apps]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[TechCrunch Disrupt]]></category>
+		<category><![CDATA[zoom]]></category>
+		<category><![CDATA[Eric Yuan]]></category>
+		<category><![CDATA[TechCrunch Disrupt 2025]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3062836</guid>
+
+					<description><![CDATA[Zoom CEO Eric Yuan says that, in a few years, we should be working a three- to four-day workweek because of AI.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>20-year-old dropouts built AI notetaker Turbo AI and grew it to 5 million users</title>
+		<link>https://techcrunch.com/2025/10/23/20-year-old-dropouts-built-ai-notetaker-turbo-ai-to-5-million-users/</link>
+		
+		<dc:creator><![CDATA[Tage Kene-Okafor]]></dc:creator>
+		<pubDate>Thu, 23 Oct 2025 19:25:00 +0000</pubDate>
+				<category><![CDATA[Startups]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[turbo ai]]></category>
+		<category><![CDATA[AI notetaker]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3060888</guid>
+
+					<description><![CDATA[Rudy Arora and Sarthak Dhawan, two 20-year-old college dropouts, grew an AI note-taker app to five million users and an eight-figure ARR, they say.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>GM&#8217;s under-the-hood overhaul puts AI and automated driving at the center</title>
+		<link>https://techcrunch.com/2025/10/22/gms-under-the-hood-overhaul-puts-ai-and-automated-driving-at-the-center/</link>
+		
+		<dc:creator><![CDATA[Kirsten Korosec]]></dc:creator>
+		<pubDate>Wed, 22 Oct 2025 15:00:00 +0000</pubDate>
+				<category><![CDATA[Transportation]]></category>
+		<category><![CDATA[Cadillac]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Software]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<category><![CDATA[GM]]></category>
+		<category><![CDATA[EVs]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3060469</guid>
+
+					<description><![CDATA[The U.S. automaker's technological overhaul will debut in two years with the Cadillac Escalade IQ.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>You can now text Spotify&#8217;s AI DJ</title>
+		<link>https://techcrunch.com/2025/10/15/you-can-now-text-spotifys-ai-dj/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Wed, 15 Oct 2025 14:17:28 +0000</pubDate>
+				<category><![CDATA[TC]]></category>
+		<category><![CDATA[Media & Entertainment]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Spotify]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3057751</guid>
+
+					<description><![CDATA[Spotify's AI DJ now takes text commands and accepts Spanish-language music requests by voice. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Google&#8217;s Gemini can now help you schedule Google Calendar meetings</title>
+		<link>https://techcrunch.com/2025/10/14/googles-gemini-can-now-help-you-schedule-google-calendar-meetings/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Tue, 14 Oct 2025 16:10:46 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[google calendar]]></category>
+		<category><![CDATA[google gemini]]></category>
+		<category><![CDATA[gemini]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[gmail]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3057187</guid>
+
+					<description><![CDATA[Designed for one-on-one meetings, the tool lets you insert available time slots directly into an email, automatically creating a calendar invite once a recipient selects a time.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Google updates Search and Discover with collapsible ads, AI features, and more</title>
+		<link>https://techcrunch.com/2025/10/14/google-updates-search-and-discover-with-collapsible-ads-ai-features-and-more/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Tue, 14 Oct 2025 15:12:42 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[Search]]></category>
+		<category><![CDATA[Ads]]></category>
+		<category><![CDATA[ad tech]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3057147</guid>
+
+					<description><![CDATA[Google is rolling out updates to Search and Discover that introduce AI-powered features, improved navigation, and a new option to collapse ads. While users can now hide sponsored results, the “Sponsored” label will remain visible as they scroll — making ads persistent even when collapsed. Additional changes include new sports updates in Search and AI-driven topic previews in the Discover feed, launching first in the U.S., South Korea, and India.
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Prince Harry and Meghan call out the harmful effects of social media on today&#8217;s youth</title>
+		<link>https://techcrunch.com/2025/10/11/prince-harry-and-meghan-call-out-the-harmful-effects-of-social-media-on-todays-youth/</link>
+		
+		<dc:creator><![CDATA[Dominic-Madori Davis]]></dc:creator>
+		<pubDate>Sat, 11 Oct 2025 16:57:37 +0000</pubDate>
+				<category><![CDATA[Media & Entertainment]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[big tech]]></category>
+		<category><![CDATA[prince harry]]></category>
+		<category><![CDATA[Meghan Markle]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3056641</guid>
+
+					<description><![CDATA[“We have witnessed the explosion of unregulated artificial intelligence, heard more and more stories from heartbroken families, and watched parents all over the world become increasingly concerned about their children’s digital lives,” Prince Harry said at the Project Healthy Minds gala.  ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Zendesk says its new AI agent can solve 80% of support issues</title>
+		<link>https://techcrunch.com/2025/10/08/zendesk-says-its-new-ai-agent-can-solve-80-of-support-issues/</link>
+		
+		<dc:creator><![CDATA[Russell Brandom]]></dc:creator>
+		<pubDate>Wed, 08 Oct 2025 17:00:25 +0000</pubDate>
+				<category><![CDATA[TC]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[CRM]]></category>
+		<category><![CDATA[Zendesk]]></category>
+		<category><![CDATA[Automation]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3055390</guid>
+
+					<description><![CDATA[Zendesk has launched a new autonomous support agent that should solve 80% of support issues without human intervention. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Google launches its AI vibe-coding app Opal in 15 more countries</title>
+		<link>https://techcrunch.com/2025/10/07/google-launches-its-ai-vibe-coding-app-opal-in-15-more-countries/</link>
+		
+		<dc:creator><![CDATA[Aisha Malik]]></dc:creator>
+		<pubDate>Tue, 07 Oct 2025 19:54:34 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[opal]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3055150</guid>
+
+					<description><![CDATA[The app, which lets you create mini web apps using text prompts, is now available in Canada, India, Japan, South Korea, Vietnam, Indonesia, Brazil, Singapore, Colombia, El Salvador, Costa Rica, Panamá, Honduras, Argentina, and Pakistan. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Taylor Swift fans accuse singer of using AI in her Google scavenger hunt videos</title>
+		<link>https://techcrunch.com/2025/10/06/taylor-swift-fans-accuse-singer-of-using-ai-in-her-google-scavenger-hunt-videos/</link>
+		
+		<dc:creator><![CDATA[Amanda Silberling]]></dc:creator>
+		<pubDate>Mon, 06 Oct 2025 20:50:16 +0000</pubDate>
+				<category><![CDATA[Media & Entertainment]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[taylor swift]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3054659</guid>
+
+					<description><![CDATA[Swifties love a puzzle, but some were rubbed the wrong way by a promotional scavenger hunt which appeared to use AI-generated videos.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Anker offered Eufy camera owners $2 per video for AI training</title>
+		<link>https://techcrunch.com/2025/10/04/anker-offered-to-pay-eufy-camera-owners-to-share-videos-for-training-its-ai/</link>
+		
+		<dc:creator><![CDATA[Lorenzo Franceschi-Bicchierai]]></dc:creator>
+		<pubDate>Sat, 04 Oct 2025 18:19:42 +0000</pubDate>
+				<category><![CDATA[Security]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[privacy]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[surveillance]]></category>
+		<category><![CDATA[Exclusive]]></category>
+		<category><![CDATA[Anker]]></category>
+		<category><![CDATA[Eufy]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3053233</guid>
+
+					<description><![CDATA[Hundreds of Eufy customers have donated hundreds of thousands of videos to train the company’s AI systems. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>OpenAI&#8217;s Sora soars to No. 1 on Apple&#8217;s US App Store</title>
+		<link>https://techcrunch.com/2025/10/03/openais-sora-soars-to-no-1-on-the-u-s-app-store/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Fri, 03 Oct 2025 16:48:32 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Social]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[sora]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3053683</guid>
+
+					<description><![CDATA[OpenAI's Sora app for AI videos is a viral hit, despite being invite-only for now and limited to users in the U.S. and Canada at launch. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Instagram head says company is not using your microphone to listen to you (with AI data, it won&#8217;t need to)</title>
+		<link>https://techcrunch.com/2025/10/01/instagram-head-says-company-is-not-using-your-microphone-to-listen-to-you-with-ai-data-it-wont-need-to/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Wed, 01 Oct 2025 22:19:51 +0000</pubDate>
+				<category><![CDATA[Social]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[TC]]></category>
+		<category><![CDATA[Facebook]]></category>
+		<category><![CDATA[Meta]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[ad targeting]]></category>
+		<category><![CDATA[Instagram]]></category>
+		<category><![CDATA[Adtech]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3053306</guid>
+
+					<description><![CDATA[The idea that Meta would secretly turn on the microphones on users' phones to record their conversations is an age-old conspiracy theory -- and one that the company has disputed before.]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+<channel>
+<title>ITmedia 総合記事一覧 </title>
+<link>https://www.itmedia.co.jp/</link>
+<description>ITmediaブランドのメディアの総合記事一覧です。 </description>
+<language>ja</language>
+<copyright>Copyright (c) 2025 ITmedia, Inc. All Rights Reserved.</copyright>
+<pubDate>Tue, 18 Nov 2025 08:25:00 +0900</pubDate>
+<item>
+<title>[ITmedia エンタープライズ] FortiWebに「管理コマンド実行」の重大脆弱性　緊急対応を</title>
+<link>https://www.itmedia.co.jp/enterprise/articles/2511/18/news047.html</link>
+<description>FortinetはFortiWebに相対パストラバーサル脆弱性が存在し、管理GUI経由で管理権限操作に到達され得ると発表した。既に悪用も確認されており、早急な対応が求められる。</description>
+<pubDate>Tue, 18 Nov 2025 08:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 「おせちの平均価格」3万円に迫る　節約志向と豪華志向で二極化進む</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news054.html</link>
+<description>2026年のおせち料理は、平均価格2万9098円で過去最高に迫る。節約志向の商品と豪華志向の商品で二極化が進み、値上げ幅や内容にも差が出ている。</description>
+<pubDate>Tue, 18 Nov 2025 08:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 責任者がいない、現場の職員が動かない──自治体DXを阻む、2つの「症例」</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news010.html</link>
+<description>自治体がDXを推進する上で、多くの自治体が共通の「症例」を抱えている。それがDX推進を阻む壁になっていることが分かった。「責任者がいない」「現場の職員が動かない」。こうした状況を変えるには、どうすればいいのか？</description>
+<pubDate>Tue, 18 Nov 2025 08:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia エンタープライズ] 三菱UFJ、OpenAIと戦略協業を本格化　ChatGPT Enterpriseを全行員に導入</title>
+<link>https://www.itmedia.co.jp/enterprise/articles/2511/18/news036.html</link>
+<description>三菱UFJ銀行はOpenAIと協業を強化し、ChatGPT Enterpriseを本格導入する。業務効率化、人材育成、新サービス開発を進め、「AI-Native企業」への転換を図る。</description>
+<pubDate>Tue, 18 Nov 2025 08:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia エンタープライズ] pgAdmin4にCVSS9.1のRCE脆弱性　緊急更新を推奨</title>
+<link>https://www.itmedia.co.jp/enterprise/articles/2511/18/news048.html</link>
+<description>pgAdmin4のサーバモードにおけるPLAIN形式ダンプのリストア処理に深刻なRCE脆弱性が確認されている。開発側は修正版9.10を公開し、早急な更新が求められる。</description>
+<pubDate>Tue, 18 Nov 2025 08:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 「PoC死」を乗り越えよ――AIエージェント時代に企業が回すべき「3つのエンジン」</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news009.html</link>
+<description>生成AI導入が進む中、多くの企業が「PoC死」の壁に直面している。AIエージェント時代を乗り切るには、全社員教育から実践、ビジネス開発へと進化する「3つのエンジン」を回す必要があるとスキルアップNeXtの田原氏は語る。</description>
+<pubDate>Tue, 18 Nov 2025 08:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] 「現金なし」万博、来場者の満足度は？　公式が調査　一方、店舗には課題も</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/18/news065.html</link>
+<description>“全面キャッシュレス”で開催した大阪・関西万博。決済利用者の満足度は9割を超え、店舗での決済関連作業に要する時間は約10分の1に削減された――万博協会は11月17日、キャッシュレス決済導入の効果を検証した報告書を公表した。</description>
+<pubDate>Tue, 18 Nov 2025 07:52:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] KDDI、auじぶん銀行との連携強化した新プラン　自社「経済圏」につなぎ止め狙う</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news063.html</link>
+<description>KDDIは17日、グループのインターネット銀行「auじぶん銀行」との連携を強化した携帯電話料金の新プランを発表した。</description>
+<pubDate>Tue, 18 Nov 2025 07:30:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia エグゼクティブ] 最初期から最晩年の作品まで、染色家・柚木沙弥郎の75年の歩みをたどる展覧会が開催</title>
+<link>https://mag.executive.itmedia.co.jp/executive/articles/2511/18/news021.html</link>
+<description>東京の街の“ローカルエキスパート”が、仕事の合間に一息つけるスポットやイベントを紹介します。東京の街の“ローカルエキスパート”が、仕事の合間に一息つけるスポットやイベントを紹介します。</description>
+<pubDate>Tue, 18 Nov 2025 07:08:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia エグゼクティブ] 第44回：1on1が営業の“詰め会”……Z世代が「ダサい」と去っていく会社　古い組織体質を変えるために、営業トップに求められる観点</title>
+<link>https://mag.executive.itmedia.co.jp/executive/articles/2511/18/news005.html</link>
+<description>営業部長にはマネジメント、リーダーシップ、人材育成の3要素が不可欠で、そのうえで外へ出るべきだ。</description>
+<pubDate>Tue, 18 Nov 2025 07:03:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia エンタープライズ] 農薬分野の老舗がAS/400をS/4HANA Cloud Public Editionへ　個別最適化した運用をどう変える</title>
+<link>https://www.itmedia.co.jp/enterprise/articles/2511/17/news044.html</link>
+<description>丸和バイオケミカルは、改修コストや属人化が課題だった旧基幹システムAS/400を刷新し、SaaS型ERP、SAP S/4HANA Cloud Public Editionを採用した。Fit to Standardに基づき業務を標準化し、個別最適化を脱却を目指す。</description>
+<pubDate>Tue, 18 Nov 2025 07:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia エンタープライズ] アップデート1つで運命が変わる？　放置された機器が“攻撃者の資産”になる瞬間</title>
+<link>https://www.itmedia.co.jp/enterprise/articles/2511/18/news017.html</link>
+<description>ランサムウェア攻撃の背後でいま静かに広がっているのが“ネットワーク機器”を踏み台にした侵入です。VPN機器や家庭用ルーター、さらにはスマート家電まで──常時接続のデバイスが全て攻撃対象になる中、現実的な備えはあるのでしょうか。</description>
+<pubDate>Tue, 18 Nov 2025 07:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 「並々ならぬ覚悟が必要」　30代の未経験転職、企業はどう評価しているのか</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news034.html</link>
+<description>学情によると、キャリア採用の拡大に伴い、30代を対象にした採用を強化する企業が増えているという。企業は30代のキャリアチェンジをどのように評価しているのだろうか？</description>
+<pubDate>Tue, 18 Nov 2025 06:30:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 若者の“情報疲れ”か　9割が「毎日ニュース必要」も、読む時間はわずか</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news039.html</link>
+<description>20～30代の9割が「毎日ニュースが必要」と回答する一方、読む時間は「30分以下」が7割超。情報過多による取捨選択の負担や、信頼できるニュースへの強いニーズが明らかになった。</description>
+<pubDate>Tue, 18 Nov 2025 06:30:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] なぜ、運転がワクワクする音になるのか？　ヤマハ3輪EV“音づくりの秘密”に迫る</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news022.html</link>
+<description>ジャパンモビリティショーで、ヤマハの3輪EV「TRICERA proto（トライセラ プロト）」が登場した。3輪手動操舵（3WS）の特徴とは何か。エンジン音の開発に携わる担当者に話を聞き、音の奥深さに迫った。</description>
+<pubDate>Tue, 18 Nov 2025 06:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 天下一品、ロサンゼルスに海外初の直営店オープン　海外戦略の最重要拠点の一つに</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/18/news030.html</link>
+<description>「天下一品」は12月8日、米国ロサンゼルスに「天下一品 LA本店」をオープンする。</description>
+<pubDate>Tue, 18 Nov 2025 06:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] もうすぐスタート！　1年間で最もビッグなディスカウント「Amazon ブラックフライデー」のポイントキャンペーンをチェック！</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/18/news041.html</link>
+<description>年内最後のビッグセール「Amazon ブラックフライデー」が今年も始まる。先行セールも含めると11日間に及ぶ本セールでは、3つのキャンペーンが同時進行する。上手に利用して、最大のお得を手に入れよう。</description>
+<pubDate>Tue, 18 Nov 2025 00:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] auが新料金プラン「マネ活2」で“キャッシュバック”を強化した理由　毎年刷新してでも価値を最適化する</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news086.html</link>
+<description>KDDIは11月17日に「auバリューリンク マネ活2」を12月から提供すると発表した。松田浩路社長が繰り返し強調したのは、変化の激しい通信・金融環境に合わせて“価値づくりを連続的に行う”という姿勢だった。発表会を通して感じた“価値づくり”の本気度を読み解く。</description>
+<pubDate>Mon, 17 Nov 2025 20:01:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] 「ポケセンどうなる？」　マルイシティ横浜の閉店にSNS悲鳴、理由は「契約満了」と丸井</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news097.html</link>
+<description>横浜駅前の商業施設「マルイシティ横浜」が26年2月に閉店すると公表し、SNSで話題になっている。</description>
+<pubDate>Mon, 17 Nov 2025 19:27:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 次のロマンスカーは淡い水色　引退したVSEの後継として展望席「復活」</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/17/news096.html</link>
+<description>小田急電鉄は17日、令和11（2029）年3月にデビューする新型ロマンスカーの概要を発表した。</description>
+<pubDate>Mon, 17 Nov 2025 18:57:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] AirPods Pro 3用向けアラミド繊維製ケース発売　MagSafe充電や「探す」アプリにも対応</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news094.html</link>
+<description>ディーフは、ワイヤレスイヤフォン「AirPods Pro 3」専用アラミド繊維製ケース「Ultra Slim ＆ Light Case DURO」を12月上旬から販売開始。脱着時の擦り傷を低減する保護フィルムも付属し、価格は4980円（税込み）。</description>
+<pubDate>Mon, 17 Nov 2025 18:27:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] 新型ロマンスカー、展望席に“雫”をイメージした大型ガラス採用、車体は淡い水色に　小田急が概要発表</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news092.html</link>
+<description>小田急電鉄は17日、2029年3月に就役予定の新型ロマンスカーの概要を発表した。「水」をテーマに開発を進める。</description>
+<pubDate>Mon, 17 Nov 2025 18:05:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] au PAY マーケットで「BLACK FRIDAY 2025」　最大50％ポイント還元や1万ポイント還元あり</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news073.html</link>
+<description>総合ショッピングサイト「au PAY マーケット」は、11月21日から12月2日まで「BLACK FRIDAY 2025」を開催。最大40％のポイントを還元し11月23日の「三太郎の日」は合計で最大50％のポイント還元となる。</description>
+<pubDate>Mon, 17 Nov 2025 17:56:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] GitHubで最も使われた言語は？　最もコントリビュータが増加したOSSは？　2025年の年次レポート公開</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news091.html</link>
+<description>米GitHubは、この1年のGitHubにおけるGitHubの利用動向やオープンソースの動向などをまとめた年次レポート「Octoverse 2025」を発表しました。</description>
+<pubDate>Mon, 17 Nov 2025 17:26:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] NFC活用の「LINEタッチ」提供　スマホをかざしてクーポン取得やモバイルオーダーが可能に</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news088.html</link>
+<description>LINEヤフーは、LINE公式アカウントの新機能「LINEタッチ」を提供開始。スマートフォンを専用のNFCタグにかざせば「LINE公式アカウント」や「LINEミニアプリ」などが起動し、友だち追加やモバイルオーダーなどを瞬時に利用できる。</description>
+<pubDate>Mon, 17 Nov 2025 17:08:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] 5インチベイドライブと360mmラジエーターが同居する“時代超越PCケース”登場！</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/17/news082.html</link>
+<description>5インチベイ需要の高まりに応えるようなミドルタワーケースや、下部にくびれが入った特徴的なmicroATXケースが登場している。オフィス需要も高いゲーミングキーボードも売り場に並んでいる。</description>
+<pubDate>Mon, 17 Nov 2025 17:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] 3分で10曲発掘　未知ボカロ曲の“サビだけ”再生「Kiite Check」　「初音ミク」開発元と産総研</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news083.html</link>
+<description>3分あれば10曲チェックでき、「日々のすきま時間で新たな楽曲に出会える」としている。</description>
+<pubDate>Mon, 17 Nov 2025 16:40:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] NFC連携「LINEタッチ」開始　“かざして友達追加”など　店舗向けに</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news081.html</link>
+<description>店舗に設置した専用NFCタグに顧客のスマートフォンをかざすだけで、店舗のLINE公式アカウントやLINEミニアプリを起動できる。</description>
+<pubDate>Mon, 17 Nov 2025 16:04:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] XPPenがエントリー12型液晶ペンタブ「Artist 12 3rd」を発売　1万6384段階の筆圧入力に対応</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/17/news080.html</link>
+<description>XPPenは、エントリークラスモデルとなる12型液晶ペンタブレット「Artist 12 3rd 日本限定版」を発表した。</description>
+<pubDate>Mon, 17 Nov 2025 16:01:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia ビジネスオンライン] 勝てる企業同士で組む──「SaaS is Dead」時代にラクスが見いだした“勝ち筋”とは？</title>
+<link>https://www.itmedia.co.jp/business/articles/2511/17/news079.html</link>
+<description>国内SaaS業界トップランナーのラクスは11月17日、タレントマネジメントシステム「タレントパレット」を運営するプラスアルファ・コンサルティングとの資本業務提携を発表した。「SaaS is Dead」時代、企業間の連携は、1つの勝ち筋になるのだろうか。ラクスの考えを聞いた。</description>
+<pubDate>Mon, 17 Nov 2025 15:48:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] 「dポイント」10周年記念第3弾、抽選で最大1000ポイントもらえるルーレット開催　最大80回参加できる</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news066.html</link>
+<description>NTTドコモは「dポイント10周年記念キャンペーン」として抽選で最大1000ポイントのdポイントを進呈する「dポイント10周年記念第3弾 dポイントルーレット」キャンペーンを実施。期間は12月1日から2026年3月31日まで。</description>
+<pubDate>Mon, 17 Nov 2025 15:45:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] Boulies、日本人の体形に適したゲーミングチェア</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/17/news077.html</link>
+<description>ブーリスは、日本限定モデルとなるゲーミングチェア「Boulies Master Neo」を発表した。</description>
+<pubDate>Mon, 17 Nov 2025 15:33:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia エンタープライズ] なぜOracleは「エージェンティックAI」という言葉を避けるのか？　同社の最新動向から探る</title>
+<link>https://www.itmedia.co.jp/enterprise/articles/2511/17/news069.html</link>
+<description>AIが自律的に計画・実行するためのシステムである「エージェンティックAI」が注目される中、その動きの最前線にいると目されるOracleは現時点でこの言葉を使っていない。同社の業務アプリケーションの最新動向から、エージェンティックAIの行方を探る。</description>
+<pubDate>Mon, 17 Nov 2025 14:30:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] フライデーだけど金曜じゃない？　日本の「ブラックフライデー」、既に始まっているサイトも</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news074.html</link>
+<description>日本の大手ECサイトでは、秋のセールとして「ブラックフライデー」が定着してきた。ブラックフライデーは、米国の感謝祭（11月の第4木曜日）の翌日の金曜日に行われるセールイベント。暦通りなら28日からなのだが、日本の大手ECサイトでは、既に始まっているところもある。</description>
+<pubDate>Mon, 17 Nov 2025 14:27:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] 婚活サービス「ゼクシィ縁結び」＆「ゼクシィ縁結びエージェント」が終了へ　リクルートが発表</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news075.html</link>
+<description>リクルートは、恋愛マッチングサービス「ゼクシィ縁結び」と結婚相談所「ゼクシィ縁結びエージェント」のサービスを終了すると発表した。</description>
+<pubDate>Mon, 17 Nov 2025 14:14:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] 国内カード10社、共同でフィッシング詐欺に注意喚起　メールなど送信も「個人情報の入力は求めません」</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news072.html</link>
+<description>ジェーシービー（JCB）など国内のクレジットカード会社10社は11月17日、日本クレジットカード協会（JCCA）と共同で、フィッシング詐欺によるカード不正利用を防ぐための注意喚起を始めた。注意喚起メールを顧客に送信する他、各社の会員向けサイトなどに特設ページや警告バナーを設置するという。</description>
+<pubDate>Mon, 17 Nov 2025 13:52:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] ヒグマ抱っこカフェ「めっちゃかわいい」本物と勘違い……生成AIの偽情報が作る危険な世界</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news071.html</link>
+<description>クマによる被害が相次ぐ中、生成AIで作成されたとみられる偽動画がSNS上で拡散している。クマに餌付けをしたり、子グマを抱きかかえたり。不自然な場面があっても、スマートフォンで短い動画が次々と流れると判断しづらいとみられ、専門家は「誤解や命の危険を招きかねない」と注意を呼び掛けている。</description>
+<pubDate>Mon, 17 Nov 2025 13:29:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] 「中国外交部ジェネレーター」話題　ツールが同時多発、SNSは大喜利に　台湾現地メディアも反応</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news070.html</link>
+<description>高市早苗総理が11月7日の衆議院予算委員会で「台湾有事は存立危機事態になり得る」と発言し、それを撤回しないことを受け、中国外交部は13日から15日にかけてXで「台湾問題で火遊びをするな」などと警告する画像を複数公開した。一方、中国外交部の投稿を模した画像ジェネレーターが同時多発的に生まれ、日本で話題になっている。</description>
+<pubDate>Mon, 17 Nov 2025 13:10:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] アンカー、2基のカメラを内蔵した屋外向け高機能セキュリティカメラ「Eufy eufyCam S4」</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/17/news067.html</link>
+<description>アンカー・ジャパンは、計2基のカメラを備えた屋外向けセキュリティカメラ「Eufy eufyCam S4」を発表した。</description>
+<pubDate>Mon, 17 Nov 2025 12:49:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] KDDI、Netflixの広告付きプランが最大5カ月無料に　au・UQ経由での新規加入者向けに提供</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news063.html</link>
+<description>KDDIと沖縄セルラー電話、Netflixは11月17日、auとUQ mobileの契約者を対象に、「Netflix（広告つきスタンダード）」を最大5カ月間、追加料金なしで利用できるキャンペーンを12月1日から実施すると発表した。2026年4月30日までの期間限定で、auまたはUQ mobile経由でNetflixに新規加入する場合に適用される。</description>
+<pubDate>Mon, 17 Nov 2025 12:32:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] Nextorage、液晶パネルを内蔵した多機能ポータブルSSD「NX-PFS1SE」の一般販売を開始</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/17/news061.html</link>
+<description>Nextorageは、多機能設計のUSB外付けポータブルSSD「NX-PFS1SE」の一般販売開始を発表した。</description>
+<pubDate>Mon, 17 Nov 2025 12:15:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] au／UQ mobileユーザーはNetflixが890円割引×5カ月に　12月からキャンペーン</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news060.html</link>
+<description>KDDIがNetflixと連携し、動画配信サービスの連携を強化する。Netflixの利用料金から5カ月間、890円を割り引く。スマートテレビ「SKYWORTH Smart TV」の割引も実施する。</description>
+<pubDate>Mon, 17 Nov 2025 12:13:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] モバイルディスプレイなのに27型のビッグサイズ！　ディスプレイアームも付属しマルチな設置に対応した「ASUS ZenScreen MB27ACF」を試す</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/17/news051.html</link>
+<description>27型というビッグサイズながら、モバイルディスプレイというユニークな製品がASUS JAPANの「ASUS ZenScreen MB27ACF」だ。さまざまな用途で試してみた。</description>
+<pubDate>Mon, 17 Nov 2025 12:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia PC USER] GIGABYTE、240Hz駆動に対応した有機ELパネル採用31.5型ゲーミングディスプレイなど3製品</title>
+<link>https://www.itmedia.co.jp/pcuser/articles/2511/17/news057.html</link>
+<description>ニューエックスは、GIGABYTE製となる31.5型有機ELゲーミングディスプレイ「MO32U2」など3製品の取り扱いを発表した。</description>
+<pubDate>Mon, 17 Nov 2025 11:53:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] “ウマ娘訴訟”で特損7億2700万円計上──サイバーエージェントが発表　内訳は明かさず</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news055.html</link>
+<description>サイバーエージェントは、特許権侵害に関する訴訟によって特別損失として7億2700万円を計上したと発表した。</description>
+<pubDate>Mon, 17 Nov 2025 11:36:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] auが新料金「マネ活2」発表　銀行やクレカの連携で月最大4700円相当を還元</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news053.html</link>
+<description>KDDIと沖縄セルラーは、auのスマートフォン向け新料金プランとして「auバリューリンク マネ活2」と「使い放題MAX＋ マネ活2」を発表。データ通信が使い放題であることに加え、「auじぶん銀行」との連携特典を強化。毎月合計最大4700円相当の還元を実現する。</description>
+<pubDate>Mon, 17 Nov 2025 11:31:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia News] サイバーエージェント社長交代　藤田氏は代表権のある会長に</title>
+<link>https://www.itmedia.co.jp/news/articles/2511/17/news047.html</link>
+<description>執行役員の山内隆裕氏（42）が代表取締役社長に昇格する。</description>
+<pubDate>Mon, 17 Nov 2025 10:50:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] auが「U18バリュープラン」発表　22歳まで10GBが月額2398円、割引適用で月額1078円に</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news040.html</link>
+<description>KDDIと沖縄セルラーは、16歳以上に提供している2段階制料金プラン「U16バリュープラン」を、2025年12月1日から「U18バリュープラン」にリニューアルする。22歳までお得な料金で利用できる。「U18ギガ増量キャンペーン」により、1段階目の3GBを10GBに増量する。</description>
+<pubDate>Mon, 17 Nov 2025 10:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] UQ mobile、39歳以下が550円割引×12カ月のキャンペーン　18歳以下の「UQ親子応援割」も</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news039.html</link>
+<description>KDDIと沖縄セルラーが、「UQ親子応援割」と「UQサンキュー応援割」を2025年11月21日から提供する。UQ親子応援割では、18歳以下のユーザーとその家族を対象に、「トクトクプラン2」の月額料金を加入の翌月から12カ月間、1650円を割り引く。UQサンキュー応援割では、39歳以下のユーザーを対象に、適用条件を満たした翌月から「コミコミプランバリュー」の月額料金を550円割り引く。</description>
+<pubDate>Mon, 17 Nov 2025 10:00:00 +0900</pubDate>
+</item>
+<item>
+<title>[ITmedia Mobile] 【ワークマン】1780円の「コーデュラ エコショルダー小」　スマホ収納にも適したファスナーポケットあり</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2511/17/news035.html</link>
+<description>ワークマンで販売中の「コーデュラ エコショルダー小」を紹介。リサイクル糸を使用し、擦れや摩耗に耐久性のあるコーデュラ生地へ水をはじくはっ水加工を施している。内側にはメッシュポケットを備え、価格は1780円（税込み）。</description>
+<pubDate>Mon, 17 Nov 2025 10:00:00 +0900</pubDate>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:admin="http://webns.net/mvcb/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:atom="http://www.w3.org/2005/Atom">
+
+    <channel>
+    <atom:link href="http://gigazine.net/news/rss_2.0/" rel="self" type="application/rss+xml" />
+    <title>GIGAZINE</title>
+    <link>https://gigazine.net/</link>
+    <description>日々のあらゆる雑談に役立つネタを提供するIT系ニュースサイト。起きている限りほぼ毎日更新中。</description>
+    <dc:language>ja-JP</dc:language>
+    
+    <dc:rights>Copyright 2025</dc:rights>
+    <dc:date>2025-11-18T08:00:00+09:00</dc:date>
+    <admin:generatorAgent rdf:resource="http://www.pmachine.com/" />
+    
+
+    <item>
+      <title>創造性とは「ウサギの脳に、カメの心」を持つこと</title>
+      <link>https://gigazine.net/news/20251118&#45;hare&#45;brain&#45;tortoise&#45;mind/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251118-hare-brain-tortoise-mind/</guid>
+      <description><![CDATA[認知科学者であり、教育コンサルタントでもあるガイ・クラクストン氏が、創造性を解放するのに必要なことは「ウサギの脳に、カメの心」を持つことであると語っています。<p><b><a href="https://gigazine.net/news/20251118&#45;hare&#45;brain&#45;tortoise&#45;mind/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Tue, 18 Nov 2025 08:00:00 +0900</pubDate>
+      <dc:subject>動画,</dc:subject>
+      <dc:date>2025-11-18T08:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>「街灯をEV用の充電ステーションにする実験」でわかったこととは？</title>
+      <link>https://gigazine.net/news/20251118&#45;streetlight&#45;ev&#45;chargers/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251118-streetlight-ev-chargers/</guid>
+      <description><![CDATA[近年は環境負荷を軽減するため、ガソリン車からEV(電気自動車)への切り替えを検討する個人や企業が増えていますが、EVへの切り替えのネックとなっているのが、「EV用の充電ステーションが街中に少ない」「そもそも自宅にEV用の充電ステーションを設置できるようなガレージがない」といった問題です。そこで、アメリカのミズーリ州カンザスシティで「街灯をEVの用充電ステーションにする」という実験が行われました。<p><b><a href="https://gigazine.net/news/20251118&#45;streetlight&#45;ev&#45;chargers/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Tue, 18 Nov 2025 07:00:00 +0900</pubDate>
+      <dc:subject>サイエンス, 乗り物,</dc:subject>
+      <dc:date>2025-11-18T07:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>最近の映画がもはや「リアル」に感じられない理由とは？</title>
+      <link>https://gigazine.net/news/20251117&#45;why&#45;movies&#45;just&#45;dont&#45;feel&#45;real/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-why-movies-just-dont-feel-real/</guid>
+      <description><![CDATA[最近の映画がどこか偽物っぽく感じられる、という不満は珍しい意見ではありません。そして、それはデジタル撮影やカラーグレーディング、照明、CGのせいだという意見もよくみられます。この問題について、映画批評を行うYouTubeチャンネル・Like Stories of Oldを運営するトム・ヴァン・デル・リンデン氏が1つの見解をムービーで示しています。<p><b><a href="https://gigazine.net/news/20251117&#45;why&#45;movies&#45;just&#45;dont&#45;feel&#45;real/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 22:30:00 +0900</pubDate>
+      <dc:subject>動画, 映画,</dc:subject>
+      <dc:date>2025-11-17T22:30:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>「なるほど！」と思う瞬間「ひらめき」を生み出す脳の仕組みとひらめきが記憶に残る理由とは</title>
+      <link>https://gigazine.net/news/20251117&#45;brain&#45;aha&#45;moments/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-brain-aha-moments/</guid>
+      <description><![CDATA[分からないことに頭を悩ませていると、まるで突然答えが降ってきたかのように感じる「ひらめき」を覚えることがあります。このひらめきが一体どういう仕組みで生じるのかを、デューク大学の認知神経科学者たちが解明しました。<p><b><a href="https://gigazine.net/news/20251117&#45;brain&#45;aha&#45;moments/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 21:10:00 +0900</pubDate>
+      <dc:subject>サイエンス,</dc:subject>
+      <dc:date>2025-11-17T21:10:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>「毎日プレイしないと不利になる」「仲間意識を植え付ける」などゲーム中毒をわざと引き起こす悪質なダークパターンたち</title>
+      <link>https://gigazine.net/news/20251117&#45;dark&#45;pattern&#45;game/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-dark-pattern-game/</guid>
+      <description><![CDATA[スマートフォン向けゲームの中にはユーザーに課金を強いるための悪質なシステムを採用しているものも存在しています。そんなスマートフォン向けゲームにおけるダークパターンについてまとめたウェブサイトが「DarkPattern.games」です。<p><b><a href="https://gigazine.net/news/20251117&#45;dark&#45;pattern&#45;game/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 19:00:00 +0900</pubDate>
+      <dc:subject>スマホ, ゲーム,</dc:subject>
+      <dc:date>2025-11-17T19:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>2025年11月17日のヘッドラインニュース</title>
+      <link>https://gigazine.net/news/20251117&#45;headline/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-headline/</guid>
+      <description><![CDATA[口腔内の殺菌・消毒ができるドロップ「ヴイックス メディケイテッド ドロップ」と「ちいかわ」のコラボ企画が2025年12月4日(木)からスタートします。数量限定で、「ヴイックス メディケイテッド ドロップ」(20個入り×3セット)にちいかわコラボケース「ポケットヴイックス」が付いたオリジナル企画品が発売されるほか、Xのフォロー＆リポストで「ポケットヴイックス」6種コンプリートセットが100名に当たります。<p><b><a href="https://gigazine.net/news/20251117&#45;headline/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 18:55:00 +0900</pubDate>
+      <dc:subject>ヘッドライン,</dc:subject>
+      <dc:date>2025-11-17T18:55:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>検閲を解除した脱獄版LLMを簡単に生成できるツール「Heretic」</title>
+      <link>https://gigazine.net/news/20251117&#45;heretic/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-heretic/</guid>
+      <description><![CDATA[一般的に、大規模言語モデルには不適切な応答を出力しないようにする検閲が取り込まれています。この検閲をオリジナルの性能を可能な限り維持しつつ除去できるツールが「Heretic」です。<p><b><a href="https://gigazine.net/news/20251117&#45;heretic/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 18:35:00 +0900</pubDate>
+      <dc:subject>AI,</dc:subject>
+      <dc:date>2025-11-17T18:35:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>阻止されたはずのEUのプライベートメッセージスキャン計画「チャットコントロール」が改悪され「チャットコントロール2.0」として復活</title>
+      <link>https://gigazine.net/news/20251117&#45;eu&#45;chat&#45;control&#45;2/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-eu-chat-control-2/</guid>
+      <description><![CDATA[児童を性的虐待から保護することを名目に、既存のプライバシー保護システムを破壊してしまうような監視システムの導入を目論むフレームワークがChat Control(チャットコントロール、チャット規制法)です。チャットコントロールは撤回されたばかりなのですが、改悪され「チャットコントロール2.0」として復活しています。<p><b><a href="https://gigazine.net/news/20251117&#45;eu&#45;chat&#45;control&#45;2/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 16:39:00 +0900</pubDate>
+      <dc:subject>ネットサービス,</dc:subject>
+      <dc:date>2025-11-17T16:39:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>毎分9つの異なるAIモデルで作られた新しい時計が表示され続ける「AI World Clocks」</title>
+      <link>https://gigazine.net/news/20251117&#45;ai&#45;world&#45;clocks/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-ai-world-clocks/</guid>
+      <description><![CDATA[AIモデルに作らせた「時計」を表示し続けるウェブサイト「AI World Clocks」が公開されています。AIは同じプロンプト(命令文)を与えられても全く異なる結果を出力するというのがよく分かるサイトになっています。<p><b><a href="https://gigazine.net/news/20251117&#45;ai&#45;world&#45;clocks/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 16:00:00 +0900</pubDate>
+      <dc:subject>AI, デザイン,</dc:subject>
+      <dc:date>2025-11-17T16:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>本来Appleデバイスでしか使えないAirPods Pro独自の機能をAndroidでも使えるようにする「LibrePods」</title>
+      <link>https://gigazine.net/news/20251117&#45;airpods&#45;librepods/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-airpods-librepods/</guid>
+      <description><![CDATA[Apple純正のノイズキャンセリング機能搭載ワイヤレスイヤホンであるAirPodsは、耳に着けているかどうかを判断して音楽をコントロールする「自動耳装着検出」や、会話を始めると自動で音量が下がる「会話感知」など、さまざまな独自機能を備えています。通常、これらの独自機能はAppleデバイスでしか使えませんが、これをAndroidなどのデバイスでも使用可能にするツール「LibrePods」がGitHubで公開されています。<p><b><a href="https://gigazine.net/news/20251117&#45;airpods&#45;librepods/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 15:00:00 +0900</pubDate>
+      <dc:subject>ハードウェア, ソフトウェア,</dc:subject>
+      <dc:date>2025-11-17T15:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>「ウェブ魚拓サービスのArchive.todayに圧力をかける団体の実態は非常に怪しい」という調査結果をAdGuard DNSが公表</title>
+      <link>https://gigazine.net/news/20251117&#45;suspicious&#45;pressure&#45;on&#45;archive&#45;today/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-suspicious-pressure-on-archive-today/</guid>
+      <description><![CDATA[ウェブページのスナップショットを保存するアーカイブサイト「archive.today」について、広告ブロックDNSサーバーを運営するAdGuard DNSが「archive.todayをブロックしろという不当な圧力があった」とブログで報告しています。<p><b><a href="https://gigazine.net/news/20251117&#45;suspicious&#45;pressure&#45;on&#45;archive&#45;today/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 13:00:00 +0900</pubDate>
+      <dc:subject>ネットサービス,</dc:subject>
+      <dc:date>2025-11-17T13:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>企業からのデータ流出ルートは「ウェブブラウザでのコピペ」が最多</title>
+      <link>https://gigazine.net/news/20251117&#45;browser&#45;copy&#45;paste&#45;data&#45;leak/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-browser-copy-paste-data-leak/</guid>
+      <description><![CDATA[企業から外部にデータが漏れるルートとして、これまでは「添付ファイル」「アップロード」「ファイル共有」などが危険視されてきましたが、最新の調査により「ウェブブラウザからコピー＆ペーストを介して流出する」という事例が最も多くなっていることがわかりました。<p><b><a href="https://gigazine.net/news/20251117&#45;browser&#45;copy&#45;paste&#45;data&#45;leak/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 12:31:00 +0900</pubDate>
+      <dc:subject>ソフトウェア, セキュリティ,</dc:subject>
+      <dc:date>2025-11-17T12:31:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>「中国のスパイがAIで情報を盗み出していた」とAnthropicが発表、証拠の提示が少なく信ぴょう性が低いという指摘も</title>
+      <link>https://gigazine.net/news/20251117&#45;ai&#45;orchestrated&#45;chinese&#45;cyber&#45;spy&#45;anthropic/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-ai-orchestrated-chinese-cyber-spy-anthropic/</guid>
+      <description><![CDATA[チャットAI「Claude」の開発元であるAnthropicが「AIエージェントを用いたスパイ活動を検知し、阻止した」とする報告書を2025年11月14日に公開しました。報告書には中国政府と関係のある攻撃者がAnthropic製AIツールを用いてテクノロジー企業や政府に対する攻撃を実施していたと記されています。<p><b><a href="https://gigazine.net/news/20251117&#45;ai&#45;orchestrated&#45;chinese&#45;cyber&#45;spy&#45;anthropic/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 12:10:00 +0900</pubDate>
+      <dc:subject>AI, セキュリティ,</dc:subject>
+      <dc:date>2025-11-17T12:10:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>中国南部で直径約900mの桁外れに大きいクレーターが発見される</title>
+      <link>https://gigazine.net/news/20251117&#45;chinas&#45;900&#45;meters&#45;impact&#45;crater/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-chinas-900-meters-impact-crater/</guid>
+      <description><![CDATA[中国南部の広東省肇慶(ちょうけい)市で、直径820～900mの巨大なクレーターが発見されました。「Jinlin crater(金林クレーター)」と名付けられたこのクレーターは、約1万1700年前から現代に至る完新世にできた、かなり新しいものであるとのことです。<p><b><a href="https://gigazine.net/news/20251117&#45;chinas&#45;900&#45;meters&#45;impact&#45;crater/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 12:00:00 +0900</pubDate>
+      <dc:subject>無料メンバー, サイエンス,</dc:subject>
+      <dc:date>2025-11-17T12:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>街で愛された猫がロボタクシーにひかれて死亡し地元民の反Waymo感情が爆発</title>
+      <link>https://gigazine.net/news/20251117&#45;beloved&#45;cat&#45;death&#45;waymo&#45;criticism/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-beloved-cat-death-waymo-criticism/</guid>
+      <description><![CDATA[アメリカ・カリフォルニア州サンフランシスコのミッション地区にある酒屋の看板猫として地域の人々に愛されていた猫のキットカットが、Google発の自動運転タクシーであるWaymoの車両にひかれて死亡しました。地域住民からはWaymoへの批判の声が上がっています。<p><b><a href="https://gigazine.net/news/20251117&#45;beloved&#45;cat&#45;death&#45;waymo&#45;criticism/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 11:39:00 +0900</pubDate>
+      <dc:subject>乗り物,</dc:subject>
+      <dc:date>2025-11-17T11:39:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>濃厚なカカオの風味がなめらかな口どけとともに広がるハーゲンダッツのミニカップ「ガナッシュショコラ」試食レビュー</title>
+      <link>https://gigazine.net/news/20251117&#45;haagen&#45;dazs&#45;ganache&#45;chocolat/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-haagen-dazs-ganache-chocolat/</guid>
+      <description><![CDATA[ハーゲンダッツから、通年で販売する新フレーバーとしてミニカップ「ガナッシュショコラ」が2025年11月18日に登場します。チョコレートアイスクリームに濃密ガナッシュが入って、コク深く奥行きのあるチョコレートの味わいと濃密でなめらかな口どけが特徴のフレーバーになっているとのこと。一足早く食べる機会を得られたので、実際に食べてその味を確かめてみました。<p><b><a href="https://gigazine.net/news/20251117&#45;haagen&#45;dazs&#45;ganache&#45;chocolat/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 11:30:00 +0900</pubDate>
+      <dc:subject>試食,</dc:subject>
+      <dc:date>2025-11-17T11:30:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>中国が台湾系インフルエンサーを逮捕するため報奨金を出す</title>
+      <link>https://gigazine.net/news/20251117&#45;china&#45;bounties&#45;taiwan&#45;influencers/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-china-bounties-taiwan-influencers/</guid>
+      <description><![CDATA[中国政府を批判する「分離主義行為」を犯したとして、中国の公安当局が台湾のインフルエンサー2名を指名手配しました。当局は、逮捕に繋がる情報の提供に報奨金を出すと発表しています。<p><b><a href="https://gigazine.net/news/20251117&#45;china&#45;bounties&#45;taiwan&#45;influencers/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 11:05:00 +0900</pubDate>
+      <dc:subject>メモ,</dc:subject>
+      <dc:date>2025-11-17T11:05:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>ChatGPTにグループチャット機能が追加されたので使ってみた</title>
+      <link>https://gigazine.net/news/20251117&#45;chatgpt&#45;group&#45;chat/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-chatgpt-group-chat/</guid>
+      <description><![CDATA[OpenAIがChatGPTのグループチャット機能のテストを2025年11月13日に開始しました。グループチャット機能を使えば、複数人で会話しつつChatGPTにアイデア出しや検索、画像生成などのタスクを依頼することが可能。便利そうだったのでユーザーの招待手順やChatGPTへの質問方法を確かめてみました。<p><b><a href="https://gigazine.net/news/20251117&#45;chatgpt&#45;group&#45;chat/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 10:39:00 +0900</pubDate>
+      <dc:subject>AI, スマホ, レビュー,</dc:subject>
+      <dc:date>2025-11-17T10:39:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>3年間使われた中古SSDを「新品」として販売していた悪質な販売店</title>
+      <link>https://gigazine.net/news/20251117&#45;ssd&#45;old&#45;new/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-ssd-old-new/</guid>
+      <description><![CDATA[Amazonで新品のSSDを買ったネットワークエンジニアのジョン・コズビック氏が、3年使用された中古品をつかまされたとして警告を発しました。<p><b><a href="https://gigazine.net/news/20251117&#45;ssd&#45;old&#45;new/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 10:00:00 +0900</pubDate>
+      <dc:subject>ハードウェア,</dc:subject>
+      <dc:date>2025-11-17T10:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>テスラの家庭用蓄電池「Powerwall」のバッテリーはどのように劣化していくのか？</title>
+      <link>https://gigazine.net/news/20251117&#45;analysis&#45;powerwall&#45;battery&#45;retention/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-analysis-powerwall-battery-retention/</guid>
+      <description><![CDATA[電気自動車メーカーのテスラが販売する家庭用蓄電池の「Powerwall」は、太陽光発電システムなどから得た余剰電力を蓄電し、停電を検知すると自動的に家庭内へ電気を供給することが可能です。そんなPowerwallのバッテリー状態を管理するアプリ「Netzero for Powerwall」の開発チームが、Powerwallのバッテリーが時間と共にどのように劣化していのかを分析しています。<p><b><a href="https://gigazine.net/news/20251117&#45;analysis&#45;powerwall&#45;battery&#45;retention/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 08:00:00 +0900</pubDate>
+      <dc:subject>ハードウェア,</dc:subject>
+      <dc:date>2025-11-17T08:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>無料でどんなゲームでも昔のテレビ画面みたいに変える「ShaderGlass」</title>
+      <link>https://gigazine.net/news/20251117&#45;shaderglass/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251117-shaderglass/</guid>
+      <description><![CDATA[「ShaderGlass」はWindows PC上でGPUシェーダーを実行するためのオーバーレイで、デスクトップやウィンドウをブラウン管の画面で映したような見た目にすることができます。昔のゲームをPCで遊んでいて「見た目がくっきりしすぎていて雰囲気が出ない」という時にお役立ちです。<p><b><a href="https://gigazine.net/news/20251117&#45;shaderglass/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Mon, 17 Nov 2025 07:00:00 +0900</pubDate>
+      <dc:subject>メモ, ソフトウェア, ゲーム,</dc:subject>
+      <dc:date>2025-11-17T07:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>アメリカでファミコンを「NES」として販売した理由とは？ NES発売40周年で任天堂の元従業員が語る</title>
+      <link>https://gigazine.net/news/20251116&#45;nintendo&#45;entertainment&#45;system&#45;40th&#45;aniversary/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-nintendo-entertainment-system-40th-aniversary/</guid>
+      <description><![CDATA[任天堂のファミリーコンピュータ(ファミコン)は、アメリカでは「Nintendo Entertainment System(NES)」という名前で売り出されており、本体やコントローラー、カセットに至るまで形状が全く異なります。なぜ日本のファミコンのままではなくNESとして新たなデザインとともに売り出したのかについて、任天堂のアメリカ法人「Nintendo of America(NoA)」の元従業員がNES発売40周年を記念するパネルディスカッションで語りました。<p><b><a href="https://gigazine.net/news/20251116&#45;nintendo&#45;entertainment&#45;system&#45;40th&#45;aniversary/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 23:30:00 +0900</pubDate>
+      <dc:subject>動画, ハードウェア, ゲーム,</dc:subject>
+      <dc:date>2025-11-16T23:30:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>Appleのティム・クックCEOが早ければ2026年に辞任か、最有力後継者はハードウェア担当幹部のジョン・ターナス</title>
+      <link>https://gigazine.net/news/20251116&#45;apple&#45;ceo&#45;tim&#45;cook&#45;to&#45;step&#45;down/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-apple-ceo-tim-cook-to-step-down/</guid>
+      <description><![CDATA[Appleが、2011年から14年にわたりCEOを務めているティム・クック氏の後継者選びの本格的な準備に入っていることを、フィナンシャル・タイムズが複数の関係者からの情報として報じました。クックCEOは早ければ2026年に退任する見込みだそうです。<p><b><a href="https://gigazine.net/news/20251116&#45;apple&#45;ceo&#45;tim&#45;cook&#45;to&#45;step&#45;down/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 23:10:00 +0900</pubDate>
+      <dc:subject>メモ,</dc:subject>
+      <dc:date>2025-11-16T23:10:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>「Xperia 10 VII」で奈良～京都をうろうろして写真・動画を撮りまくってみた作例いろいろ</title>
+      <link>https://gigazine.net/news/20251116&#45;xperia&#45;10&#45;vii&#45;camera/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-xperia-10-vii-camera/</guid>
+      <description><![CDATA[Xperiaとして初めてレンズを横に並べたという2025年10月登場のXperia 10 VIIを持って、観光名所の奈良や京都を少しぶらつき、いろんなところで写真や動画を撮影してきました。Xperia 10 VIIで、特に細かい設定をしない場合にどういったものが撮れるのか、参考にしてみてください。<p><b><a href="https://gigazine.net/news/20251116&#45;xperia&#45;10&#45;vii&#45;camera/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 23:05:00 +0900</pubDate>
+      <dc:subject>動画, スマホ, レビュー,</dc:subject>
+      <dc:date>2025-11-16T23:05:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>ダイヤモンドが「炭」にならず地上まで運ばれる仕組み</title>
+      <link>https://gigazine.net/news/20251116&#45;diamond&#45;survive&#45;surface&#45;condition/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-diamond-survive-surface-condition/</guid>
+      <description><![CDATA[ダイヤモンドの多くは火成岩のキンバーライトに含まれています。地球深部から急速に上昇し地表に噴出する際、ダイヤモンドが炭化されずに運ばれる仕組みが最新研究で明らかになりました。<p><b><a href="https://gigazine.net/news/20251116&#45;diamond&#45;survive&#45;surface&#45;condition/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 23:00:00 +0900</pubDate>
+      <dc:subject>サイエンス,</dc:subject>
+      <dc:date>2025-11-16T23:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>騙されてポルノに出演した女性が決済代行業者を提訴、決済サービスがなければポルノも撮られなかったとして</title>
+      <link>https://gigazine.net/news/20251116&#45;porn&#45;victim&#45;sue&#45;payment&#45;processors/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-porn-victim-sue-payment-processors/</guid>
+      <description><![CDATA[女性をだましてポルノを撮影し公開していたウェブサイト「GirlsDoPorn」に出演した女性らが、複数の決済代行業者を訴えました。女性らは、決済代行業者がサービスを提供しなければGirlsDoPornは成立し得ず、自分たちがポルノを撮影されることもなかっただろうと主張しています。<p><b><a href="https://gigazine.net/news/20251116&#45;porn&#45;victim&#45;sue&#45;payment&#45;processors/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 22:00:00 +0900</pubDate>
+      <dc:subject>メモ,</dc:subject>
+      <dc:date>2025-11-16T22:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>OpenAI・Google・AnthropicのAIには「私はロボットではありません」のCAPTCHAを突破する能力に大きな差があることが判明</title>
+      <link>https://gigazine.net/news/20251116&#45;gpt&#45;5&#45;gemini&#45;claude&#45;captcha/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-gpt-5-gemini-claude-captcha/</guid>
+      <description><![CDATA[インターネットで情報を収集していると、「私はロボットではありません」と記されたチェックボックスが出現し、面倒なクイズを出題されることがよくあります。このチェックボックスやクイズ問題は不正なボットを検出する「CAPTCHA」という仕組みなのですが、AIの発達によって人間の力を借りずともボット単体でCAPTCHAを突破できるようになりつつあります。ボット検出システムとAIの関係を調べているRoundtable Researchは、各種AIのCAPTCHA突破能力を調査し、その結果を公開しました。<p><b><a href="https://gigazine.net/news/20251116&#45;gpt&#45;5&#45;gemini&#45;claude&#45;captcha/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 21:43:00 +0900</pubDate>
+      <dc:subject>AI,</dc:subject>
+      <dc:date>2025-11-16T21:43:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>自作の小さなRPGでパフォーマンス上の問題を引き起こした原因とは？</title>
+      <link>https://gigazine.net/news/20251116&#45;performance&#45;issues&#45;in&#45;tiny&#45;rpg/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-performance-issues-in-tiny-rpg/</guid>
+      <description><![CDATA[ゲームの開発者が、自作の小さなRPGでパフォーマンス上の問題が発生し、原因を調査した結果について解説したことが話題になりました。当初は原因の見当が付かずコミュニティに助けを求める一方で自身でも調査を進めた結果、想定外の問題が複合的に作用していたことが明らかになりました。<p><b><a href="https://gigazine.net/news/20251116&#45;performance&#45;issues&#45;in&#45;tiny&#45;rpg/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 21:00:00 +0900</pubDate>
+      <dc:subject>ソフトウェア, ゲーム,</dc:subject>
+      <dc:date>2025-11-16T21:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>デジタル画像にディザリングが必要な理由</title>
+      <link>https://gigazine.net/news/20251116&#45;digital&#45;images&#45;dithering/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-digital-images-dithering/</guid>
+      <description><![CDATA[デジタル画像には、画像の色数を削減したり異なる色で置き換えたりする際に使われる「ディザリング」という技法があります。ディザリングはどのようなもので、なぜ必要なのかについてデザインエンジニアのダン・ホリック氏が解説しています。<p><b><a href="https://gigazine.net/news/20251116&#45;digital&#45;images&#45;dithering/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 19:00:00 +0900</pubDate>
+      <dc:subject>デザイン,</dc:subject>
+      <dc:date>2025-11-16T19:00:00+09:00</dc:date>
+    </item>
+
+    <item>
+      <title>AppleがApple Watchの血中酸素濃度測定機能に関する特許侵害訴訟で陪審員から980億円の支払いを命じられる</title>
+      <link>https://gigazine.net/news/20251116&#45;us&#45;jury&#45;apple&#45;pay&#45;masimo&#45;634&#45;million/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20251116-us-jury-apple-pay-masimo-634-million/</guid>
+      <description><![CDATA[AppleはApple Watchに搭載されている血中酸素センサーが特許を侵害しているとして、医療機器メーカーのMasimoから訴訟を提起されています。現地時間の2025年11月14日、この訴訟に関する陪審裁判で、Appleが6億3400万ドル(約980億円)の支払いを命じられました。<p><b><a href="https://gigazine.net/news/20251116&#45;us&#45;jury&#45;apple&#45;pay&#45;masimo&#45;634&#45;million/">続きを読む...</a></b></p>]]></description>
+      <pubDate>Sun, 16 Nov 2025 10:00:00 +0900</pubDate>
+      <dc:subject>ハードウェア,</dc:subject>
+      <dc:date>2025-11-16T10:00:00+09:00</dc:date>
+    </item>
+
+    
+    </channel>
+</rss>
